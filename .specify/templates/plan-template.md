@@ -40,7 +40,17 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **I. SOLID & Monorepo Boundaries**: No shared package imports from
+      app internals; platform APIs isolated behind abstractions; no circular
+      dependencies.
+- [ ] **II. KISS & YAGNI**: No premature abstraction — shared code has ≥2
+      consumers; shallow structures; early returns.
+- [ ] **III. Strict TypeScript Discipline**: No `any`; Server/Client
+      Component boundaries clear; VS Code logic decoupled from `vscode` module.
+- [ ] **IV. JetBrains Platform Safety**: UI thread never blocked; Plugin SDK
+      architecture followed; disposables registered.
+- [ ] **V. Context-Aware Development Workflow**: Target app/package stated;
+      cross-package flow outlined before code; file splits proposed if needed.
 
 ## Project Structure
 
